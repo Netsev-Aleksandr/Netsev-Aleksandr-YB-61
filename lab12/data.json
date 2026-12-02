@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Лаванда узколистная",
+    "category": "многолетники",
+    "amount": 6,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Томат Черри",
+    "category": "овощные культуры",
+    "amount": 12,
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Гортензия метельчатая",
+    "category": "кустарники",
+    "amount": 3,
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "Розмарин лекарственный",
+    "category": "пряные травы",
+    "amount": 4,
+    "completed": false
+  }
+]
